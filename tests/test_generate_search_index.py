@@ -135,15 +135,16 @@ def test_a_set_without_a_path_is_an_error() -> None:
 @pytest.mark.parametrize(
     ("declared", "indexed"),
     [
-        ({}, ""),
-        ({"source_language": None}, ""),
+        ({}, "en"),
+        ({"source_language": None}, "en"),
         ({"source_language": "de"}, "de"),
         ({"source_language": "pt-BR"}, "pt"),
     ],
     ids=["omitted", "null", "declared", "regional-tag"],
 )
 def test_the_source_language_of_a_set_entry(declared: dict, indexed: str) -> None:
-    """The index records the base code of the set's source language."""
+    """The index records the base code of the set's source language, and a
+    set that declares none is English, as in the engine."""
     entry = gsi.build_set_entry(
         {"id": "probe", "target_language": "fr", "level": "a1", **declared},
         1,
