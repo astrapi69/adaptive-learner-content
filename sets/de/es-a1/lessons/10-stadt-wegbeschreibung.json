@@ -4,7 +4,7 @@
   "description": "Orte in der Stadt und Wegbeschreibungen auf Spanisch - mit der wichtigen Regel der Verschmelzungen al und del, auf Deutsch erklärt.",
   "target_language": "es",
   "source_language": "de",
-  "estimated_minutes": 13,
+  "estimated_minutes": 14,
   "cards": [
     {
       "id": "la-calle",
@@ -366,6 +366,53 @@
         ],
         "cloze_mode": "type",
         "hint": "a + la verschmilzt nicht - es bleibt 'a la'."
+      }
+    },
+    {
+      "id": "ex-drill-al-a-la",
+      "type": "exercise",
+      "theory_ref": "intro-verschmelzungen",
+      "title": "Gleiches Muster: al oder a la",
+      "exercise": {
+        "id": "ex-drill-al-a-la",
+        "stable_id": "ex-my60kflq001t6",
+        "type": "cloze",
+        "prompt": "Ergänze den Satz nach dem Muster. 'Ich gehe zum Museum und zum Bahnhof.'",
+        "card_ids": [
+          "voy-al-banco",
+          "el-museo",
+          "la-estacion"
+        ],
+        "examples": [
+          {
+            "content": "Voy al banco. (el banco)"
+          },
+          {
+            "content": "Voy a la plaza. (la plaza)"
+          }
+        ],
+        "sentence": "Voy ___ museo y ___ estación.",
+        "blanks": [
+          {
+            "accept": [
+              "al"
+            ],
+            "hint": "el museo: a + el = al"
+          },
+          {
+            "accept": [
+              "a la"
+            ],
+            "hint": "la estación: a + la bleibt getrennt"
+          }
+        ],
+        "distractors": [
+          "a el",
+          "del",
+          "de la"
+        ],
+        "cloze_mode": "tiles",
+        "hint": "Schau auf den Artikel des Ortes: el oder la?"
       }
     },
     {

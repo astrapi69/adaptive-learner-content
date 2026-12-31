@@ -188,6 +188,14 @@ for `I am Anna` only there.
   "hint": "…" }
 ```
 
+`"cloze_mode": "tiles"` gives the learner a word bank instead of input
+fields: the first `accept` entry of every blank plus `distractors`,
+shuffled. With `examples` (sentences shown before the answer) it is a
+pattern drill; see `ex-drill-al-a-la` in
+`sets/de/es-a1/lessons/10-stadt-wegbeschreibung.json`. App versions up to
+2.19.0 do not know this mode: the server refuses the whole lesson, the
+browser version shows input fields.
+
 ### word_tiles
 ```jsonc
 { "type": "word_tiles", "prompt": "Build: Hello, thank you", "card_ids": [ … ],
