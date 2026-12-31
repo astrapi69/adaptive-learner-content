@@ -33,7 +33,7 @@ sets:
     source_language: en
     level: B1
     path: sets/en/es-b1
-    version: '1.0.0'
+    version: '1.0.1'
     lesson_count: 15
     domain: language
     tags:
@@ -43,6 +43,11 @@ sets:
 metadata:
   author: Asterios Raptis
   license: CC-BY-SA-4.0
+  # ex-cloze-sino of lesson 8: the picture choice of the same lesson
+  # (ex-pic-sino) asks for sino after a negative again. The learning
+  # history is kept; the row leaves review scheduling.
+  retired_ids:
+    - ex-ms9433k64dicy
   lessons:
     - 01-subjuntivo-presente.json
     - 02-subjuntivo-disparadores.json

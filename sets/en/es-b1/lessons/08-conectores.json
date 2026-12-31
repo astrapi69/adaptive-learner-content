@@ -5,7 +5,7 @@
   "target_language": "es",
   "source_language": "en",
   "domain": "language",
-  "estimated_minutes": 20,
+  "estimated_minutes": 18,
   "cards": [
     {
       "id": "con-porque",
@@ -186,23 +186,6 @@
           {"left": "así que", "right": "so"}
         ],
         "direction": "target_to_source"
-      }
-    },
-    {
-      "id": "ex-cloze-sino",
-      "type": "exercise",
-      "theory_ref": "intro",
-      "title": "Correcting a negative",
-      "exercise": {
-        "id": "ex-cloze-sino",
-        "stable_id": "ex-ms9433k64dicy",
-        "type": "cloze",
-        "prompt": "Fill the gap. The first part is negative and you are replacing it.",
-        "card_ids": ["con-pero-sino"],
-        "sentence": "No es té, ___ café.",
-        "blanks": [{"accept": ["sino"]}],
-        "cloze_mode": "type",
-        "hint": "Negative + replacement → not 'pero'. It corrects: 'not X, but rather Y'."
       }
     },
     {
