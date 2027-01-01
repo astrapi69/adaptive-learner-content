@@ -191,9 +191,9 @@ for `I am Anna` only there.
 `"cloze_mode": "tiles"` gives the learner a word bank instead of input
 fields: the first `accept` entry of every blank plus `distractors`,
 shuffled. With `examples` (sentences shown before the answer) it is a
-pattern drill; see `ex-drill-al-a-la` in
-`sets/de/es-a1/lessons/10-stadt-wegbeschreibung.json`. App versions up to
-2.19.0 do not know this mode: the server refuses the whole lesson, the
+pattern drill; `ex-drill-al-a-la` in the lesson `10-stadt-wegbeschreibung`
+of the set `de/es-a1` in adaptive-learner-content is one. App versions up
+to 2.19.0 do not know this mode: the server refuses the whole lesson, the
 browser version shows input fields.
 
 ### word_tiles
